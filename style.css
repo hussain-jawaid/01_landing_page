@@ -1,0 +1,144 @@
+:root {
+  --space-6: 1.5rem;
+  --surface: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  line-height: 1.5;
+  color: black;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
+}
+
+.layout {
+  height: 100vh;
+  display: flex;
+  gap: var(--space-6);
+  padding: 0 190px 60px 190px;
+  background: var(--surface);
+  position: relative;
+}
+
+.layout__left {
+  flex: 0 0 45%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.layout__right {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 2rem;
+}
+
+.layout__left #img {
+  width: 100%;
+  height: 100%;
+  background-image: url(images/main-img.png);
+  background-position: 0 0;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.layout__left button {
+  border: none;
+  border-radius: 50px;
+  background-color: #000000;
+  padding: 15px 35px;
+  font-size: 1rem;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.panel {
+  width: 100%;
+  height: 35%;
+  display: flex;
+  align-items: flex-end;
+  position: relative;
+}
+
+.card {
+  width: 100%;
+  height: 80%;
+  border: 1px solid #3c3c3d;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 1.6rem;
+  padding: 24px 20px;
+  align-items: flex-end;
+}
+
+.card div h6 {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.circle {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.circle img {
+  width: 70%;
+}
+
+.products {
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.products img {
+  width: 48%;
+}
+
+.layout .heading {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 6%;
+  font-size: 4.1rem;
+  z-index: 1000;
+}
+
+.layout .heading span {
+  color: transparent;
+  -webkit-text-stroke: 2px #2f2f30;
+}
+
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+    padding: 0 16px 40px 16px;
+  }
+  .layout__left {
+    width: 100%;
+  }
+  .layout .heading {
+    font-size: 2.25rem;
+    top: 2rem;
+  }
+}
